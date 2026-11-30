@@ -42,13 +42,14 @@ def codeGen(ans):
 
 def giveFeedback(a):
     '''tar emot en gissning (a) och returnerar feedbacken'''
-    result = ""
+    correctStr = ""
+    incorrectStr = ""
     for i, char in enumerate(a):
         if char == code[i]:
-            result += "✓"
+            correctStr += "✓"
         elif char in code:
-            result += "▢"
-    return result
+            incorrectStr += "▢"
+    return correctStr + incorrectStr
 
 def guessPrint(guess): 
     '''tar in en gissning (guess) och printar loggen för alla gissningar'''
